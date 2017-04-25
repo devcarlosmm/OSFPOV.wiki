@@ -9,4 +9,7 @@
 
 * [Consola Administración](https://console.firebase.google.com/project/osfpov/overview)
 * [Documentación AngularFire *(para AngularJS)*](https://www.firebase.com/docs/web/libraries/angular/api.html#angularfire-firebaseobject)
-* [Ejemplo *(para Angular2)*](https://github.com/firebase/firepano/blob/gh-pages/firepano.js)
+* [Ejemplo *(para Angular 2)*](https://github.com/firebase/firepano/blob/gh-pages/firepano.js)
+
+## AngularFire2
+* [Incidencia con los cambios para Angular 4](https://github.com/angular/angularfire2/issues/854)
